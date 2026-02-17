@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>EcoSphere Innovations</title>
+<style>
+*{margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif;}
+body{background:#f4f6f9; text-align:center;}
+
+nav{background:#2e7d32; padding:15px;}
+nav a{color:white; margin:0 20px; text-decoration:none; font-weight:bold;}
+nav a:hover{color:yellow;}
+
+.page{
+  display:none;
+  min-height:85vh;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+
+.page:target{
+  display:flex;
+}
+
+
+#home{
+  display:flex;
+}
+
+#about:target ~ #home,
+#services:target ~ #home,
+#solar:target ~ #home,
+#recycle:target ~ #home,
+#consult:target ~ #home,
+#water:target ~ #home,
+#contact:target ~ #home{
+  display:none;
+}
+
+.hero{
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1470&q=80') center/cover no-repeat;
+  color:white;
+  width:100%;
+  height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:55px;
+  margin-bottom:15px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+.hero p{
+  font-size:22px;
+  margin-bottom:25px;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.6);
+}
+
+.btn{
+  background:#2e7d32;
+  color:white;
+  padding:12px 25px;
+  border:none;
+  border-radius:8px;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+  text-decoration:none;
+  display:inline-block;
+}
+.btn:hover{background:#4caf50; transform: scale(1.05);}
+
+.services{display:flex; justify-content:center; flex-wrap:wrap; gap:20px; margin-top:20px;}
+.service-box{background:white; padding:20px; border-radius:10px; width:220px; box-shadow:0 0 5px rgba(0,0,0,0.1);}
+.service-box h3{margin-bottom:10px;}
+
+.about-card{background:white; width:250px; padding:15px; border-radius:10px; margin:10px; box-shadow:0 0 5px rgba(0,0,0,0.1); text-align:left;}
+.about-card h3{color:#2e7d32; margin-bottom:10px;}
+
+ul{text-align:left; margin:10px auto; padding-left:20px;}
+li{margin:8px 0;}
+
+form{background:white; padding:20px; border-radius:10px; box-shadow:0 0 5px rgba(0,0,0,0.1); width:300px;}
+input, textarea{width:100%; padding:8px; margin:5px 0;}
+
+footer{background:#2e7d32; color:white; padding:15px; margin-top:20px;}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+
+<div id="about" class="page">
+<h2>About EcoSphere Innovations</h2>
+<p>We provide eco-friendly and sustainable solutions for businesses and communities.</p>
+<div style="display:flex; justify-content:center; flex-wrap:wrap; gap:20px; margin-top:20px;">
+<div class="about-card"><h3>Vision</h3><p>Create a greener world through innovation.</p></div>
+<div class="about-card"><h3>Mission</h3><p>Deliver effective green solutions for energy, waste, and water.</p></div>
+<div class="about-card"><h3>Why Choose Us?</h3>
+<ul>
+<li>Expert Team</li>
+<li>Proven Solutions</li>
+<li>Customer Support</li>
+<li>Innovative Technologies</li>
+</ul></div>
+</div>
+</div>
+
+
+<div id="services" class="page">
+<h2>Our Services</h2>
+<div class="services">
+<div class="service-box"><h3>Solar Energy</h3><a href="#solar" class="btn">Read More</a></div>
+<div class="service-box"><h3>Recycling Solutions</h3><a href="#recycle" class="btn">Read More</a></div>
+<div class="service-box"><h3>Environmental Consulting</h3><a href="#consult" class="btn">Read More</a></div>
+<div class="service-box"><h3>Water Conservation</h3><a href="#water" class="btn">Read More</a></div>
+</div>
+</div>
+
+
+<div id="solar" class="page">
+<h2>Solar Energy</h2>
+<p>Renewable solar solutions for homes and industries.</p>
+<ul>
+<li>Panel Installation</li>
+<li>Energy Storage</li>
+<li>Maintenance Services</li>
+<li>Energy Audits</li>
+</ul>
+<a href="#services" class="btn">Back</a>
+</div>
+
+<div id="recycle" class="page">
+<h2>Recycling Solutions</h2>
+<p>Efficient waste management services.</p>
+<ul>
+<li>Plastic Recycling</li>
+<li>E-Waste Management</li>
+<li>Industrial Waste Processing</li>
+<li>Community Awareness Programs</li>
+</ul>
+<a href="#services" class="btn">Back</a>
+</div>
+
+<div id="consult" class="page">
+<h2>Environmental Consulting</h2>
+<p>Expert guidance for sustainability practices.</p>
+<ul>
+<li>Impact Assessment</li>
+<li>Sustainability Planning</li>
+<li>Regulatory Compliance</li>
+<li>Green Technology Consulting</li>
+</ul>
+<a href="#services" class="btn">Back</a>
+</div>
+
+<div id="water" class="page">
+<h2>Water Conservation</h2>
+<p>Smart water-saving technologies and solutions.</p>
+<ul>
+<li>Rainwater Harvesting</li>
+<li>Water Recycling Systems</li>
+<li>Leak Detection</li>
+<li>Water Efficiency Audits</li>
+</ul>
+<a href="#services" class="btn">Back</a>
+</div>
+
+
+<div id="contact" class="page">
+<h2>Contact Us</h2>
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="4" placeholder="Your Message"></textarea>
+<button class="btn">Send Message</button>
+</form>
+</div>
+
+
+<div id="home" class="page hero">
+<h1>EcoSphere Innovations</h1>
+<p>Innovative Sustainable Solutions for a Better Planet</p>
+<a href="#services" class="btn">Explore Services</a>
+</div>
+
+<footer>© 2026 EcoSphere Innovations | All Rights Reserved</footer>
+
+</body>
+</html>
